@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Attendance System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Employee Attendance</h1>
+        <p>Manage your daily check-in and check-out</p>
+    </header>
+
+    <section class="clock-card">
+        <div id="clock">00:00:00</div>
+        <div id="date">Loading date...</div>
+    </section>
+
+    <section class="grid">
+
+        <div class="card">
+            <h2>Attendance Status</h2>
+
+            <div id="status" class="status inactive">
+                Checked Out
+            </div>
+
+            <p>Working Time</p>
+            <div id="timer" class="timer">00:00:00</div>
+
+            <button id="checkInBtn" class="check-in">
+                Check In
+            </button>
+
+            <button id="checkOutBtn" class="check-out" disabled>
+                Check Out
+            </button>
+        </div>
+
+        <div class="card details">
+            <h2>Today's Summary</h2>
+
+            <p>Check-In Time:
+                <strong id="checkInTime">--:--:--</strong>
+            </p>
+
+            <p>Check-Out Time:
+                <strong id="checkOutTime">--:--:--</strong>
+            </p>
+
+            <p>Total Working Hours:
+                <strong id="workHours">00:00:00</strong>
+            </p>
+        </div>
+
+    </section>
+
+    <section class="card history">
+        <h2>Attendance History</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Check-In</th>
+                    <th>Check-Out</th>
+                    <th>Working Hours</th>
+                </tr>
+            </thead>
+
+            <tbody id="historyBody"></tbody>
+        </table>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
